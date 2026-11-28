@@ -1,0 +1,8 @@
+.articulo-page>a{display:inline-block;margin-bottom:1.5rem;color:var(--text,#f5f7fa);text-decoration:none}
+.article{max-width:956px;margin:1.5rem auto;padding:2.25rem;background:var(--surface,#151923);border:1px solid #303744;border-radius:1rem}
+.article .eyebrow{text-align:left;color:#35ed11;font-weight:800;letter-spacing:2px}
+.article-image{display:block;width:min(100%,760px);max-height:430px;aspect-ratio:16/9;object-fit:cover;margin:1.5rem auto 2rem;border-radius:.75rem}
+.article h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;margin:0 0 1.25rem}
+.article-summary{font-size:1.15rem;color:#cbd3df;line-height:1.65}
+.article-content{white-space:pre-line;line-height:1.85;color:#e1e6ed;margin-top:1.5rem}
+@media(max-width:640px){.article{padding:1.25rem}.article-image{margin:1rem auto 1.5rem}}
