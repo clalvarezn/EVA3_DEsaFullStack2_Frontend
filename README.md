@@ -31,6 +31,7 @@ Dado que el hardware agota stock rápido, la validación del Stock Crítico (ej.
 
 ```bash
 npm install
+npm run build
 npm run dev
 ```
 
