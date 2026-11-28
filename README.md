@@ -51,12 +51,6 @@ La autenticación, administración y pago siguen siendo demostraciones académic
 
 Los archivos de prueba están agrupados en `src/test/` y usan la extensión `*.spec.jsx`, igual que el proyecto de ejemplo. La configuración `karma.conf.cjs` ejecuta Jasmine mediante webpack, transforma JSX con Babel y genera un reporte de cobertura en `coverage/`.
 
-### Ejecutar el proyecto
-
-```bash
-npm install
-npm run dev
-```
 
 ### Ejecutar las pruebas
 
